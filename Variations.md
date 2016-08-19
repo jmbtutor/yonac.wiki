@@ -1,3 +1,5 @@
+This page lists non-standard variations to Yonac.
+
 # Multiple decks
 Multiple decks may be shuffled in. Gameplay is as with a single deck.
 
