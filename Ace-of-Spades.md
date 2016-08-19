@@ -1,4 +1,4 @@
-Yonac was inspired by the game "Ace of Spades" as described in Bob Phillips' [_Super Cool Jokes and Games for Kids_][ace-of-spades]
+Yonac was inspired by the game "Ace of Spades" as described in Bob Phillips' [_Super Cool Jokes and Games for Kids_][ace-of-spades].
 
 [ace-of-spades]: https://books.google.ca/books?id=BJcAkrsjcqoC&pg=PA72&lpg=PA72&dq=super+cool+jokes+and+games+for+kids+ace+of+spades&source=bl&ots=yQJFFEQms5&sig=tG_caZ5xeowxCiarHAm3gM3caSE&hl=en&sa=X&ved=0ahUKEwjL8-Cuu8zOAhWCYiYKHYArD_oQ6AEIEzAA
 
